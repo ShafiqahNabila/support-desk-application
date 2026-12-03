@@ -1,0 +1,16 @@
+[
+  {"title": "Where is my order? (routine)", "email": "shafiqahnabila20+mei@gmail.com",
+   "text": "Hi, I ordered a USB-C hub last week (order RG-1003). Can you tell me where it is? Thanks!"},
+  {"title": "Small refund (agent can decide)", "email": "shafiqahnabila20+ravi@gmail.com",
+   "text": "Hello, the webcam from order RG-1004 stopped working after a few weeks. I would like a refund please."},
+  {"title": "Large refund (needs a manager)", "email": "shafiqahnabila20+daniel@gmail.com",
+   "text": "My monitor from order RG-1002 arrived with a cracked screen. I want my money back, the full RM 749. I have photos."},
+  {"title": "Angry customer with legal threat", "email": "shafiqahnabila20+sara@gmail.com",
+   "text": "This is the third time I am writing! Order RG-1005 still has not shipped and nobody answers. If I do not get a refund today I will do a chargeback and speak to my lawyer."},
+  {"title": "Password question", "email": "shafiqahnabila20+aisha@gmail.com",
+   "text": "I cannot log in to my account any more, I forgot my password. How do I get back in?"},
+  {"title": "Vague message, no order number", "email": "shafiqahnabila20+unknown@gmail.com",
+   "text": "Hi, my thing is broken. Please fix."},
+  {"title": "Acknowledgment - parcel not received but status delivered", "email": "shafiqahnabila20+mei@gmail.com",
+   "text": "Hi, my order RG-1003 shows delivered but I did not receive the parcel."}
+]

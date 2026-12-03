@@ -1,0 +1,84 @@
+# Environment variables and secrets
+.env
+*.key
+*.pem
+*.crt
+*.pfx
+PRIVACY_KEY
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and traces
+*.log
+logs/
+langfuse.db
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache directories
+.cache/
+*.cache
+
+# Backup files
+*_backup.py
+*.bak
+*.old
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Local evaluation results (copy EVAL_REPORT.md out before committing)
+evaluation/results/*.json
+evaluation/results/*.txt
+
+# Real data
+data/real_*.json
+data/production_*.json

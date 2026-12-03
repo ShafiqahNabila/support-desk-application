@@ -1,0 +1,32 @@
+# Core dependencies
+python-dotenv==1.0.0
+pydantic==2.10.3
+
+# LangChain and LangGraph
+langchain==0.3.13
+langchain-core==0.3.28
+langchain-openai==0.2.14
+langchain-anthropic==0.3.4
+langgraph==0.2.60
+langgraph-checkpoint-postgres==2.0.12
+
+# Database
+psycopg==3.2.3
+psycopg-binary==3.2.3
+psycopg-pool==3.2.5
+
+# Web framework
+streamlit==1.41.1
+
+# Authentication and security
+bcrypt==4.2.1
+
+# Tracing (optional)
+langfuse==2.56.3
+
+# Email
+# Note: Gmail sending uses Python's built-in smtplib and email modules
+
+# AI Model Providers (choose one or both)
+openai==1.59.5
+anthropic==0.42.0

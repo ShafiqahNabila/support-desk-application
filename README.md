@@ -322,15 +322,15 @@ python manage.py seed-users
 ## Screenshots
 
 ### Login Page
-![Login]<img width="1006" height="617" alt="login_page" src="https://github.com/user-attachments/assets/199dfd48-44af-4a7c-9971-ca1885ef8a4c" />
+<img width="1006" height="617" alt="login_page" src="https://github.com/user-attachments/assets/199dfd48-44af-4a7c-9971-ca1885ef8a4c" />
 *Email verification required before first login*
 
 ### Customer View
-![Customer]<img width="686" height="677" alt="customer_view" src="https://github.com/user-attachments/assets/b0d075e9-3dbb-4b18-bc0d-c8887a1d27c2" />
+<img width="686" height="677" alt="customer_view" src="https://github.com/user-attachments/assets/b0d075e9-3dbb-4b18-bc0d-c8887a1d27c2" />
 *Chat interface with instant acknowledgment and ticket history*
 
 ### Staff Dashboard
-![Staff]<img width="755" height="617" alt="staff_dashboard" src="https://github.com/user-attachments/assets/4a7e8ea0-4385-4dc1-a1a3-1d505d962136" />
+<img width="755" height="617" alt="staff_dashboard" src="https://github.com/user-attachments/assets/4a7e8ea0-4385-4dc1-a1a3-1d505d962136" />
 *Pending cases with approve/reject/rewrite options*
 
 ---

@@ -322,7 +322,7 @@ python manage.py seed-users
 ## Screenshots
 
 ### Login Page
-![Login]([docs/screenshots/login.png](https://github.com/ShafiqahNabila/support-desk-application/blob/main/docs/screenshots/login_page.png))
+![Login]([https://github.com/ShafiqahNabila/support-desk-application/blob/main/docs/screenshots/login_page.png])
 *Email verification required before first login*
 
 ### Customer View
